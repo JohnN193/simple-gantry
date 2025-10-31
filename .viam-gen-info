@@ -1,0 +1,13 @@
+{
+  "module_name": "simple-ganty",
+  "namespace": "cjnj193",
+  "language": "go",
+  "resource_type": "component",
+  "resource_subtype": "switch",
+  "model_name": "gantry",
+  "enable_cloud_build": true,
+  "initialize_git": false,
+  "generator_version": "0.1.0",
+  "generated_on": "2025-10-31T15:37:15.619718Z",
+  "module_readme_link": "README.md"
+}
